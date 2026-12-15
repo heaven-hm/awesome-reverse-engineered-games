@@ -40,7 +40,6 @@ Modern game reverse engineering combines classical binary analysis (static disas
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | [IGI Recomp](https://github.com/HenryKun55/igi-recomp) (2000) | Tactical Stealth FPS | Custom AOT Recompiler + Unicorn + Capstone + FFmpeg | Ahead-of-Time (AOT) static binary recompilation of retail `IGI.exe` to portable C. Direct3D 7 translated to modern OpenGL; Indeo 5 AVI cutscenes via FFmpeg. | 100% playable native ports on macOS (Apple Silicon ARM64), PS Vita, and PC at uncapped 60+ FPS. | Completed |
 | [IGI-RE](https://github.com/slickdaddyy/IGI-RE) (2000) | Tactical Stealth FPS | Ghidra + IDA Pro | Reverse engineering and decompilation targeting the original Project I.G.I. binary. | Function recovery, disassembled game logic analysis, and file format documentation. | In progress |
-| [Project Open IGI](https://github.com/heaven-hm/project-open-igi) (2000) | Tactical Stealth FPS | C++20 + Binary Ninja + radare2 + angr + Frida | Clean-room C++20 engine reconstruction mapped to retail virtual addresses with rigorous CFG concordance gates. | Native C++20 reconstruction running 3D models, DirectX 7 terrain rendering, and QVM bytecode. | In progress |
 | [OpenIGI](https://openigi.com) (2000) | Tactical Stealth FPS | Claude Code + Codex + IDA Pro + Ghidra + Radare2 MCP | Decompiled stripped x86 engine, QVM script VM, MEF meshes, terrain LOD & AI perception via MCP agents. | Complete open-source engine reimplementation (.NET / OpenGL / Vulkan). | 1 month |
 | [IGI 2 Decomp](https://github.com/ShahriyarB/igi2-decomp) (2003) | Tactical Stealth FPS | IDA Pro + Ghidra | Disassembly analysis, structure recovery, and engine subsystems decompilation targeting the I.G.I.-2: Covert Strike executable. | Recovered game structures, weapon handlers, and mission subsystem documentation. | In progress |
 | [Legends of Future Past](https://github.com/jonradoff/lofp) (1992) | Multiplayer Online MUD / RPG | Claude Code | Reverse-engineered proprietary scripts, GM manuals & 1996 recordings without source code. | Full Go engine + React + WebSocket + MongoDB rebuild (2,273 rooms, 1,990 items). | One weekend |
@@ -69,16 +68,11 @@ Modern game reverse engineering combines classical binary analysis (static disas
     * **Author:** [@slickdaddyy](https://github.com/slickdaddyy)
     * **Approach:** Reverse engineering and decompilation project targeting the original Project I.G.I. executable.
     * **Features:** Function recovery, file format documentation, and disassembled game logic analysis.
-  * **[Project Open IGI (C++20 Reconstruction)](https://github.com/heaven-hm/project-open-igi)**
-    * **Repository:** [https://github.com/heaven-hm/project-open-igi](https://github.com/heaven-hm/project-open-igi)
-    * **Author:** [@heaven-hm](https://github.com/heaven-hm)
-    * **Approach:** Modern C++20 engine reconstruction and source port.
-    * **Features:** Clean-room architecture, modern toolchain integration, cross-platform gameplay reproduction, and developer diagnostics.
   * **[OpenIGI (Clean-Room Engine Reimplementation)](https://github.com/OpenIGI/OpenIGI)**
     * **Repository:** [https://github.com/OpenIGI/OpenIGI](https://github.com/OpenIGI/OpenIGI)
     * **Author:** [@ShahriyarB](https://github.com/ShahriyarB)
     * **Approach:** Multi-agent AI (Claude Code & Codex) connected to IDA Pro, Ghidra, and Radare2 MCP servers decompiled stripped x86 binaries in one month. The agents reconstructed the QVM bytecode virtual machine, MEF 3D meshes, continuous terrain LOD renderer, and soldier AI perception raycasting into a full open-source C#/.NET engine reimplementation.
-* **Links**: [IGI Recomp](https://github.com/HenryKun55/igi-recomp) · [IGI-RE](https://github.com/slickdaddyy/IGI-RE) · [Project Open IGI](https://github.com/heaven-hm/project-open-igi) · [OpenIGI](https://github.com/OpenIGI/OpenIGI) · [3D Editor](https://github.com/heaven-hm/project-igi-editor) · [QVM Converter](https://github.com/heaven-hm/project-igi-converter) · [Video Showcase](https://www.youtube.com/watch?v=UaLWHrA1Vhk)
+* **Links**: [IGI Recomp](https://github.com/HenryKun55/igi-recomp) · [IGI-RE](https://github.com/slickdaddyy/IGI-RE) · [3D Editor](https://github.com/heaven-hm/project-igi-editor) · [QVM Converter](https://github.com/heaven-hm/project-igi-converter) · [Video Showcase](https://www.youtube.com/watch?v=UaLWHrA1Vhk)
 
 ### 2. 🎯 I.G.I.-2: Covert Strike (IGI 2 - 2003)
 * **What the Game Is**: The direct sequel to Project I.G.I., featuring enhanced tactical stealth mechanics, squad AI, thermal vision, and expanded missions across Eastern Europe and China.
