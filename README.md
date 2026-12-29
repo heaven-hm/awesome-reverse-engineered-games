@@ -50,7 +50,7 @@ Modern game reverse engineering combines classical binary analysis (static disas
 | [Weltendämmerung](https://github.com/adolfintel/weltendaemmerung) (1980s C64) | Turn-based Strategy | Claude Code (Opus 4.5) | Spec-driven reverse engineering from 6502 machine code to modern web stack. | 1:1 accurate web browser port. | 3 days |
 | [Tomba!](https://1379.tech) (PS1) | 2.5D Action Platformer | Claude Code + Ghidra + PCSX-Redux | Created a MIPS-to-C++ static recompiler through an iterative agentic feedback loop. | Native Windows port with cutscenes, audio, combat & menus. | ~3 weeks |
 | [Era Online](https://era-online-forever.com) (1999) | MMORPG (Visual Basic 6) | Claude Code | Autonomous exploration of client binary and protocol; built extraction tools and modern server. | Full resurrection of the classic 1999 MMORPG. | Short |
-| [Keypad Era](https://github.com/xianliflc/java_port_games) (2000s J2ME) | Java phone RPG / Action | Claude + Grok + Godot | Old Java (J2ME) phone games rebuilt in Godot, with bug fixes and new content. Code is mostly AI-written; port source is not public. [Play in browser](https://xianliflc.github.io/java_port_games/index.en.html) | 6 games listed, 4 playable, 2 finished | In progress |
+| [Keypad Era](https://github.com/xianliflc/java_port_games) (2000s J2ME) | Java phone RPG / Action | Claude + Grok + Godot | Old Java (J2ME) phone games rebuilt in Godot, with bug fixes and new content. More languages are planned. Code is mostly AI-written; port source is not public. [Play in browser](https://xianliflc.github.io/java_port_games/index.en.html) | 6 games listed, 4 playable, 2 finished | In progress |
 
 ---
 
